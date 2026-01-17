@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <h1>Candidatos a eleição presidencial 2022</h1>
+
+    <form>
+      <input type="button" value="Gerar Resultado" id="gerarResultado" />
+    </form>
+
+    <div class="container">
+      <div class="candidato">
+        <img id="imgCand1" alt="Imagem do candidato" src="" />
+        <p>
+          <strong><span id="candSorteado1"></span></strong>
+        </p>
+        <p>Partido: <span id="pastCand1"></span></p>
+        <p><span id="votosCand1"></span>%</p>
+      </div>
+
+      <div class="candidato">
+        <img id="imgCand2" alt="Imagem do candidato" src="" />
+        <p>
+          <strong><span id="candSorteado2"></span></strong>
+        </p>
+        <p>Partido: <span id="pastCand2"></span></p>
+        <p><span id="votosCand2"></span>%</p>
+      </div>
+    </div>
+
+    <p class="vencedor">
+      Candidato(a) vencedor(a): <span id="candVencedor"></span>
+    </p>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

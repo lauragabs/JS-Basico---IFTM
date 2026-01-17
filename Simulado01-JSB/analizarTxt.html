@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p>1) Texto informado pelo usuário na página anterior:</p>
+    <p id="txtHome"></p>
+    <br />
+
+    <p>
+      2) Você gostaria de analisar a informação disponibilizada pelo usuário na
+      página anterior?
+    </p>
+    <form>
+      <select id="opcoes">
+        <option value="sim">Sim</option>
+        <option value="nao">Não</option>
+      </select>
+      <br />
+      <p>
+        OBS: Se você responder "não" na pergunta anterior (2), por favor informe
+        um novo texto na caixa abaixo:
+      </p>
+      <input type="text" id="novoTexto" />
+      <br />
+      <button type="button" id="btnAnalisar">Analisar Texto</button>
+
+      <hr />
+
+      <p>
+        3) Quantidade de palavras contidas no texto:
+        <span id="qtdPalavras"></span>
+      </p>
+      <br />
+
+      <label>4) Palavras iniciadas com a letra "M":</label>
+      <input type="text" name="" id="palavrasM" disabled /><br />
+
+      <label>5) Primeira palavra do texto:</label>
+      <input type="text" name="" id="primeiraPalavra" disabled /><br />
+
+      <label>6) Segunda palavra do texto:</label>
+      <input type="text" name="" id="segundaPalavra" disabled /><br />
+
+      <label>7) Última palavra do texto:</label>
+      <input type="text" name="" id="ultimaPalavra" disabled /><br />
+
+      <input
+        type="button"
+        id="btnPapaiNoel"
+        value="Abrir página do Papai Noel"
+      />
+    </form>
+
+    <script type="module" src="assets/js/analizarTxt.js"></script>
+  </body>
+</html>

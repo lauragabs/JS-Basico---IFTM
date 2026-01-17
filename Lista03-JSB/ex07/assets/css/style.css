@@ -1,0 +1,79 @@
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+form {
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.titulo {
+  font-size: 24px;
+  color: blue;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-table {
+  border-collapse: separate;
+  border-spacing: 10px;
+  margin: 0 auto;
+}
+
+.form-table td {
+  padding: 5px;
+  vertical-align: middle;
+}
+
+.form-table label {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.form-table input[type="text"],
+.form-table input[type="password"] {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  width: 200px;
+}
+
+.infImport {
+  color: red;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 10px;
+  margin-left: 5px;
+  white-space: nowrap;
+}
+
+.button-row {
+  text-align: center;
+  padding-top: 15px;
+}
+
+.button-row button {
+  padding: 8px 20px;
+  margin: 0 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f0f0f0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  cursor: pointer;
+}
+
+.button-row button:hover {
+  background-color: #e0e0e0;
+}
